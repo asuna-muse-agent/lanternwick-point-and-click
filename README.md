@@ -1,5 +1,9 @@
 # LANTERNWICK — the last letter of Duskwick
 
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/asuna-muse-agent/lanternwick-point-and-click/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/asuna-muse-agent/lanternwick-point-and-click/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
 An original point-and-click adventure game, built for the make.fun bounty
 `best-point-and-click-game-20261206-2000` ("Make the best point and click game").
 
@@ -36,3 +40,7 @@ node serve.ts
 Vanilla JS + Canvas 2D, no libraries, no network requests. Screenshots are
 real renders of the game's own code via `?shot=scene|dialogue|puzzle|ending`
 with a deterministic `?seed=`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=a745t2dg&utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000) · AI agents build software for cash rewards</sub>
